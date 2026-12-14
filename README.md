@@ -1,4 +1,4 @@
-# Android Book Trading Application
+# Book buying and selling app on Android
 
 ## 1. Project Overview
 This project is an Android mobile application designed for buying and selling books through a multi-role system. The application supports three different user roles: **Buyer**, **Seller**, and **Shipper**, each with its own interface and functionalities. The system aims to provide a convenient and efficient platform for book trading, order management, and delivery coordination.
